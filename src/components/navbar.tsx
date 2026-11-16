@@ -12,7 +12,7 @@ const links = [
 export function NavBar() {
 	const pathname = usePathname();
 	return (
-		<nav aria-label="Navigasi Utama" className="flex gap-4">
+		<nav aria-label="Navigasi Utama" className="flex gap-4 text-sm md:text-[16px]">
 			{links.map((link, index) => (
 				<span key={link.href} className="flex items-center gap-4">
 					<Link key={link.href} href={link.href} className={getLinkClassName(pathname, link.href)}>

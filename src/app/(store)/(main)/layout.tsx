@@ -23,12 +23,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col font-sans">
+      <body className="min-h-full flex flex-col font-sans mx-10">
         <header className="flex justify-center mb-8 pt-5">
           <Header />
         </header>
-        <div className="max-w-[1200px] m-auto">
-          <div className="px-4 pb-5">
+        <div className="max-w-[1200px] mx-auto">
+          <div className="md:px-4 pb-5">
             <AppBreadcrumb />
           </div>
           {children}

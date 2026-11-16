@@ -18,8 +18,8 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
 	}
 	return (
 		<main className="">
-			<section className="product-list flex ">
-				<div className="produc-img flex-1 flex justify-center">
+			<section className="product-list flex flex-col lg:flex-row ">
+				<div className="product-img flex-1 flex justify-center mb-10 lg:mb-0 lg:mr-10">
 					<Image src={product.image} alt={product.title} className="rounded-2xl object-cover" width={500} height={600} />
 				</div>
 				<div className="product-info flex-1">
