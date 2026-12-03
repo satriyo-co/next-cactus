@@ -16,18 +16,26 @@ export default function Footer() {
 					</div>
 				</div>
 				<div className="foot02 flex-1 lg:col-start-3 md:col-start-1 md:col-span-2 lg:col-span-1">
-					<ul>
+					<ul className="gap-1 flex-col flex">
 						<li>
-							<Link href="/">Home</Link>
+							<Link href="/" className="border-b-2 border-dotted">
+								Home
+							</Link>
 						</li>
 						<li>
-							<Link href="/about">About</Link>
+							<Link href="/about" className="border-b-2 border-dotted">
+								About
+							</Link>
 						</li>
 						<li>
-							<Link href="/blog">Blog</Link>
+							<Link href="/blog" className="border-b-2 border-dotted">
+								Blog
+							</Link>
 						</li>
 						<li>
-							<Link href="/">Privacy Policy</Link>
+							<Link href="/" className="border-dotted">
+								Privacy Policy
+							</Link>
 						</li>
 					</ul>
 				</div>
